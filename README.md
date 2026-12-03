@@ -1,6 +1,10 @@
 # Omen — An Agentic Time Series Forecasting Platform
 
 [![CI](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/ci.yml)
+[![ruff](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/ruff.yml/badge.svg)](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/ruff.yml)
+[![mypy](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/mypy.yml/badge.svg)](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/mypy.yml)
+[![CodeQL](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/codeql.yml/badge.svg)](https://github.com/badass-data-science/omen-agentic-time-series-forecasting/actions/workflows/codeql.yml)
+[![Status: Alpha](https://img.shields.io/badge/status-alpha-orange)](pyproject.toml)
 [![Python 3.10 | 3.11 | 3.12](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -19,8 +23,8 @@ pip install "omen-agentic-forecasting[all]"
 
 *Status: Alpha, published on PyPI. 161 real tests, and every worked
 example in the companion book was run against live tool output, not
-hand-typed. CI (GitHub Actions) runs the full suite plus ruff linting and
-mypy type-checking on every push and PR. See `CHANGELOG.md` for version
+hand-typed. CI (GitHub Actions) runs the full suite, ruff linting, mypy
+type-checking, and CodeQL security analysis on every push and PR. See `CHANGELOG.md` for version
 history.*
 
 ## Why This Exists
@@ -196,7 +200,10 @@ omen/
 ├── openclaw.config.snippet.jsonc
 ├── .github/
 │   └── workflows/
-│       └── ci.yml              # ruff + mypy + pytest (3.10/3.11/3.12) on every push/PR
+│       ├── ci.yml              # pytest (3.10/3.11/3.12) on every push/PR
+│       ├── ruff.yml            # ruff lint (pinned version from pyproject.toml)
+│       ├── mypy.yml            # mypy type-check (src/omen)
+│       └── codeql.yml          # CodeQL (python + actions), push/PR + weekly
 ├── graphify-out/                # knowledge graph of this repo (code + docs + book + images)
 │   ├── graph.json              # GraphRAG-ready nodes/edges
 │   ├── graph.html              # interactive visualization

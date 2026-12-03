@@ -51,6 +51,7 @@ harness logs and summarized in the Eval 07/09/13/15 records.
 | Development period (dates to confirm) | OpenClaw + Ollama Cloud | GLM-5.2 (*exact ID to confirm*) | The agent driving Omen's tools while the skills were developed and tested (per `AGENTS.md`); not a code author | Prompting, evaluation of agent behavior | `AGENTS.md`, `SKILL.md` playbooks |
 | *to confirm* | *to confirm* | *to confirm* | Companion book drafting and its cover image (per `book/ai_use_statement.md`) | Authorship, editing | `book/ai_use_statement.md` |
 | 2026-10-13 – 2026-10-15 | Claude Code 2.1.301 | Claude Opus 5.5 (`claude-opus-5-5`) | fastmcp ≥3.2 compatibility fix (#29) and 0.0.4/0.0.5 release prep; statsmodels 0.15 deprecation fixes (#34, #38, #39, #40) and the test fix (#41); CONTRIBUTING/SUPPORT/Code of Conduct (#27); JOSS publication assessment and evaluation plan; evaluation-plan issues #43–#59; Eval 01 record (#60); this ledger (#61); Eval 02 dataset pipeline, pilot dataset, and record | Scope and design decisions, review, merges, PyPI publishing | 11+ commits with `Co-Authored-By: Claude Opus 5.5`; PRs #27–#60 |
+| 2026-12-03 | Claude Code 2.1.336 | Claude Opus 5.5 (`claude-opus-5-5`) | Split CI into separate ruff, mypy, and CodeQL workflows; README CI/status badges | Requested the change, review, merge | Commit with `Co-Authored-By: Claude Opus 5.5` |
 
 ## Gaps to close before writing a disclosure
 
